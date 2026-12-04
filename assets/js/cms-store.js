@@ -8,7 +8,7 @@
   var ADMIN_PASSWORD = "dpd2026";
 
   var defaultData = {
-    version: "2026-08-26",
+    version: "2026-12-04",
     settings: {
       handledCountryOptions: [
         { value: "china", label: "CHINA" },
@@ -36,15 +36,6 @@
           mediaType: "video",
           media: "assets/images/dpd/main-hero-02.mp4",
           alt: "글로벌 자동화 부품 파트너십"
-        },
-        {
-          id: "hero-field-engineering",
-          enabled: true,
-          eyebrow: "FIELD ENGINEERING",
-          title: "설치부터 유지보수까지 현장을 위한 솔루션",
-          mediaType: "video",
-          media: "assets/images/dpd/main-hero-03.mp4",
-          alt: "현장 기술지원 엔지니어링"
         }
       ],
       developmentItems: [
@@ -894,6 +885,13 @@
     });
 
     next.version = database.version || next.version;
+    // 기존 저장 데이터에서도 삭제한 세 번째 기본 슬라이드를 제거한다.
+    if ((database.version || "") < "2026-12-04") {
+      next.collections.mainHero = next.collections.mainHero.filter(function (item) {
+        return item.id !== "hero-field-engineering";
+      });
+      next.version = defaultData.version;
+    }
     next.settings = Object.assign({}, clone(defaultData.settings || {}), database.settings || {});
     next.updatedAt = database.updatedAt || "";
     return next;

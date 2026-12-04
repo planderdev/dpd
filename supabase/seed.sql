@@ -4,11 +4,11 @@
 -- 지금 화면에 보이는 내용과 같으므로, 적용 직후 사이트가 그대로 유지된다.
 -- 다시 실행해도 안전하도록 id 충돌 시 갱신한다.
 
--- mainHero (3건)
+-- mainHero (2건)
+delete from public.main_hero where id = 'hero-field-engineering';
 insert into public.main_hero ("id", "enabled", "eyebrow", "title", "media_type", "media", "alt", "sort_order") values
   ('hero-total-solution', true, 'TOTAL SOLUTION', '공장 자동화의 모든 해답, 디피디에 있습니다', 'video', 'assets/images/dpd/main-hero-01.mp4', '공장 자동화 토탈 솔루션', 0),
-  ('hero-global-partnership', true, 'GLOBAL PARTNERSHIP', '글로벌 부품, 국내 기술력으로 연결하다', 'video', 'assets/images/dpd/main-hero-02.mp4', '글로벌 자동화 부품 파트너십', 1),
-  ('hero-field-engineering', true, 'FIELD ENGINEERING', '설치부터 유지보수까지 현장을 위한 솔루션', 'video', 'assets/images/dpd/main-hero-03.mp4', '현장 기술지원 엔지니어링', 2)
+  ('hero-global-partnership', true, 'GLOBAL PARTNERSHIP', '글로벌 부품, 국내 기술력으로 연결하다', 'video', 'assets/images/dpd/main-hero-02.mp4', '글로벌 자동화 부품 파트너십', 1)
 on conflict (id) do update set
   "enabled" = excluded."enabled",
   "eyebrow" = excluded."eyebrow",
