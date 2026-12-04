@@ -568,13 +568,6 @@
           "note": ""
         },
         {
-          "id": "profile-공장",
-          "enabled": true,
-          "label": "공장",
-          "value": "경기도 안산시 상록구 버대길 172 (양상동)",
-          "note": ""
-        },
-        {
           "id": "profile-주요-품목",
           "enabled": true,
           "label": "주요 품목",
