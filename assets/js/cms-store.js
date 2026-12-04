@@ -25,7 +25,7 @@
           eyebrow: "TOTAL SOLUTION",
           title: "공장 자동화의 모든 해답, 디피디에 있습니다",
           mediaType: "video",
-          media: "assets/images/dpd/main-hero-01.mp4",
+          media: "assets/images/dpd/main-hero-wave.mp4",
           alt: "공장 자동화 토탈 솔루션"
         },
         {
@@ -34,7 +34,7 @@
           eyebrow: "GLOBAL PARTNERSHIP",
           title: "글로벌 부품, 국내 기술력으로 연결하다",
           mediaType: "video",
-          media: "assets/images/dpd/main-hero-02.mp4",
+          media: "assets/images/dpd/main-hero-wave.mp4",
           alt: "글로벌 자동화 부품 파트너십"
         },
         {
@@ -43,7 +43,7 @@
           eyebrow: "FIELD ENGINEERING",
           title: "설치부터 유지보수까지 현장을 위한 솔루션",
           mediaType: "video",
-          media: "assets/images/dpd/main-hero-03.mp4",
+          media: "assets/images/dpd/main-hero-wave.mp4",
           alt: "현장 기술지원 엔지니어링"
         }
       ],

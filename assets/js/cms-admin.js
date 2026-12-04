@@ -466,7 +466,7 @@
       eyebrow: "NEW HERO",
       title: "새 메인 히어로 문구",
       mediaType: "video",
-      media: "assets/images/dpd/main-hero-01.mp4",
+      media: "assets/images/dpd/main-hero-wave.mp4",
       alt: "새 메인 히어로"
     },
     developmentItems: {
