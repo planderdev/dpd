@@ -290,8 +290,6 @@ window.DPD_CONTENT_DATA = {
       "사업분야": "Business Areas",
       "자동화 부품 개발 및 도소매 유통": "Automation component development, wholesale and retail distribution",
       "본사": "Head Office",
-      "공장": "Factory",
-      "경기도 안산시 상록구 버대길 172 (양상동)": "172 Beodae-gil, Sangnok-gu, Ansan-si, Gyeonggi-do, Korea",
       "홈페이지": "Website",
       "주식회사 디피디는 고객, 구성원, 사회가": "DPD pursues relationships in which customers,",
       "함께 성장할 수 있는 관계를 추구합니다.": "employees and society can grow together.",
@@ -334,7 +332,8 @@ window.DPD_CONTENT_DATA = {
       "디피디의 개발품목, 취급품목, 자료실, 문의 정보를 더 쉽게 확인하실 수 있도록 홈페이지를 정비했습니다.": "We have refreshed the website so you can find DPD's development items, supply items, resources and contact information more easily.",
       "HANDRIVE 도면 자료": "HANDRIVE drawing files",
       "DONGWOO ROBOT 자료": "DONGWOO ROBOT materials",
-      "ACTONE HOLLOW ROTARY REDUCER 자료": "ACTONE HOLLOW ROTARY REDUCER materials"
+      "ACTONE HOLLOW ROTARY REDUCER 자료": "ACTONE HOLLOW ROTARY REDUCER materials",
+      "본사 위치와 교통 안내를 상세히 알려드립니다.": "Find our head office location and directions."
     },
     "attrs": {
       "새창으로열기": "Open in a new window",
@@ -2808,12 +2807,6 @@ window.DPD_CONTENT_DATA = {
           "en": "Location"
         },
         {
-          "selector": "body > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > aside:nth-of-type(1) > p:nth-of-type(1)",
-          "index": 0,
-          "ko": "본사 및 공장 위치, 교통 안내를 상세히 알려드립니다.",
-          "en": "Room 417, 376 Mayu-ro, Siheung-si, Gyeonggi-do, Korea"
-        },
-        {
           "selector": "body > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
           "index": 0,
           "ko": "본사",
@@ -2866,18 +2859,6 @@ window.DPD_CONTENT_DATA = {
           "index": 0,
           "ko": "20-1번, 21번 : 시화병원 사거리 방면 정류장에서 하차 후 도보 약 6분",
           "en": "Bus 20-1, 21: get off near Shihwa Hospital intersection and walk about 6 minutes."
-        },
-        {
-          "selector": "body > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
-          "index": 0,
-          "ko": "공장",
-          "en": "Factory"
-        },
-        {
-          "selector": "body > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > h4:nth-of-type(1)",
-          "index": 0,
-          "ko": "경기도 안산시 상록구 버대길 172 (양상동)",
-          "en": "172 Beodae-gil, Sangnok-gu, Ansan-si, Gyeonggi-do, Korea"
         },
         {
           "selector": "body > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > section:nth-of-type(1) > section:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > article:nth-of-type(2) > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > div:nth-of-type(1) > strong:nth-of-type(1)",
