@@ -576,6 +576,7 @@ html.lenis.lenis-smooth iframe {
   justify-content: center;
   overflow: hidden;
   border-radius: var(--radius-24);
+  background: var(--component-main-business-card-bg);
   color: var(--color-white);
   isolation: isolate;
   outline-offset: var(--space-8);
@@ -592,7 +593,7 @@ html.lenis.lenis-smooth iframe {
   transition: opacity var(--motion-default) var(--easing-precision);
 }
 .dpd-main-business-card-link::before {
-  background: var(--component-main-business-card-overlay, linear-gradient(180deg, rgb(var(--color-primary-rgb) / 0.24) 0%, rgb(var(--color-primary-rgb) / 0.12) 38%, rgb(var(--color-primary-rgb) / 0.76) 100%));
+  background: var(--component-main-business-card-overlay, none);
 }
 .dpd-main-business-card-link::after {
   background: var(--component-main-business-card-hover-overlay, rgb(var(--color-secondary-rgb) / 0.24));
