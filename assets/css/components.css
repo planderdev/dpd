@@ -606,6 +606,7 @@ html.lenis.lenis-smooth iframe {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  filter: var(--effect-monotone);
   transform: scale(1);
   transition: transform var(--motion-slow) var(--easing-precision), filter var(--motion-default) var(--easing-precision);
 }
@@ -3653,12 +3654,13 @@ html.lenis.lenis-smooth iframe {
   position: relative;
   height: var(--component-support-process-thumb-height);
   overflow: hidden;
-  background: var(--color-surface-soft);
+  background: var(--component-support-process-thumb-bg);
 }
 .dpd-support-process-thumb img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  filter: var(--effect-monotone);
   transition: transform var(--motion-slow) var(--easing-precision);
 }
 .dpd-support-process-grid article:hover .dpd-support-process-thumb img {
@@ -4136,7 +4138,7 @@ html.lenis.lenis-smooth iframe {
   width: 100%;
   height: 100%;
   border-radius: var(--radius-32);
-  background: var(--color-primary);
+  background: var(--component-philosophy-visual-bg);
   box-shadow: var(--shadow-glass);
 }
 .dpd-pin-hero .business-intro-top-con.is-gsap-ready .dpd-greeting-pin-visual {
@@ -4154,6 +4156,7 @@ html.lenis.lenis-smooth iframe {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  filter: var(--effect-monotone);
 }
 .dpd-pin-hero .business-intro-top-con .area,
 .dpd-pin-hero .business-intro-top-con .inner {
@@ -4210,7 +4213,9 @@ html.lenis.lenis-smooth iframe {
   min-height: var(--space-320);
   border-radius: var(--radius-8);
   background: linear-gradient(180deg, rgb(var(--color-primary-rgb) / 0.12), rgb(var(--color-primary-rgb) / 0.48)), url("../images/dpd/hero-factory.jpg") center / cover no-repeat;
+  background-color: var(--component-network-card-visual-bg);
   content: "";
+  filter: var(--effect-monotone);
   grid-column: 1 / -1;
 }
 .dpd-network-info > span {
@@ -5003,7 +5008,7 @@ html.lenis.lenis-smooth iframe {
   width: 100%;
   height: 100%;
   margin: unset;
-  background: var(--color-primary);
+  background: var(--component-philosophy-visual-bg);
   transform-origin: center;
   will-change: width, height, border-radius;
 }:is(.dpd-company-greeting, .dpd-company-vision) .business-intro-top-con.is-gsap-ready .dpd-greeting-pin-visual {
@@ -5024,6 +5029,7 @@ html.lenis.lenis-smooth iframe {
   height: 100%;
   object-fit: cover;
   object-position: center;
+  filter: var(--effect-monotone);
 }:is(.dpd-company-greeting, .dpd-company-vision) .business-intro-top-con .area {
   position: relative;
   z-index: 1;

@@ -437,7 +437,12 @@ window.DPD_CONTENT_DATA = {
       "도면과 기술자료 검토용 산업 장비 제어 패널 이미지": "Industrial equipment control panel for reviewing drawings and technical documents",
       "공급과 납품을 위한 산업용 컨베이어 현장 이미지": "Industrial conveyor site for supply and delivery",
       "설치 운영 지원을 위한 로봇 자동화 설비 이미지": "Robot automation equipment for installation and operation support",
-      "유지보수 사후 대응을 위한 CNC 가공 설비 이미지": "CNC machining equipment for maintenance and after-service"
+      "유지보수 사후 대응을 위한 CNC 가공 설비 이미지": "CNC machining equipment for maintenance and after-service",
+      "자동화 솔루션 개발 로봇 자동화 설비 이미지": "Robot automation equipment for automation solution development",
+      "자동화 부품 공급 제어 패널 이미지": "Control panel for automation parts supply",
+      "기술지원 및 사후대응 엔지니어 이미지": "Engineer for technical support and after-service",
+      "자동화 솔루션 개발 설비 이미지": "Equipment for automation solution development",
+      "자동화 부품 공급 정밀 부품 이미지": "Precision components for automation parts supply"
     },
     "titles": {
       "주식회사 디피디(DPD) | 공장 자동화 토탈 솔루션": "DPD Co., Ltd. | Factory Automation Total Solutions",

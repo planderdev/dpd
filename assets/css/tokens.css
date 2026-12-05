@@ -142,8 +142,14 @@
   --component-main-visual-nav-border: 1px solid rgb(var(--color-white-rgb) / 0.4);
   --component-main-visual-nav-active-border: 1px solid var(--color-white);
   --component-main-visual-nav-color: var(--color-white);
-  /* 메인 BUSINESS 카드는 사진 없이 단색으로 쓴다. 색을 바꾸려면 이 한 줄만 고치면 된다. */
+  /* 사진을 모노톤으로 깔고 뒤에 다크 서피스를 두는 영역들.
+     이미지가 늦게 뜨거나 빠져도 같은 톤이 유지된다. */
   --component-main-business-card-bg: var(--color-dpd-surface);
+  --component-philosophy-visual-bg: var(--color-dpd-surface);
+  --component-support-process-thumb-bg: var(--color-dpd-surface);
+  --component-network-card-visual-bg: var(--color-dpd-surface);
+  /* 공장 사진을 브랜드 모노톤에 맞추는 보정. 세기를 바꾸려면 여기만 고친다. */
+  --effect-monotone: grayscale(1) contrast(1.06) brightness(0.86);
   --component-main-business-card-gap: var(--space-24);
   --component-main-business-card-height: var(--space-720);
   --component-main-business-card-rest-grow: 1;
@@ -154,7 +160,6 @@
   --component-main-business-card-copy-gap: var(--space-16);
   --component-main-business-card-copy-max-width: var(--space-560);
   --component-main-business-card-copy-reveal-height: var(--space-160);
-  /* 카드 사진을 없애면서 확대 대상이 사라졌다. 되살릴 때를 위해 값만 남겨둔다. */
   --component-main-business-card-media-hover-scale: 1.06;
   --component-main-business-card-title-shift: var(--space-32);
   --component-main-business-card-hover-label-top: var(--space-136);
@@ -168,8 +173,7 @@
   --component-main-business-card-tag-reveal-height: var(--space-192);
   --component-main-business-card-tag-border: 1px solid rgb(var(--color-white-rgb) / 0.56);
   --component-main-business-card-tag-surface: rgb(var(--color-primary-rgb) / 0.12);
-  /* 사진 위에 깔던 어둠 그라데이션. 카드가 단색이 되면서 쓰지 않는다. */
-  --component-main-business-card-overlay: none;
+  --component-main-business-card-overlay: linear-gradient(180deg, rgb(var(--color-primary-rgb) / 0.16) 0%, rgb(var(--color-primary-rgb) / 0.08) 36%, rgb(var(--color-primary-rgb) / 0.64) 100%);
   /* 카드가 단색 다크가 되면서 검정 오버레이는 보이지 않는다. 호버에서 브랜드 컬러가 올라오게 한다. */
   --component-main-business-card-hover-overlay: rgb(var(--color-secondary-rgb) / 0.88);
   --component-main-development-bg: linear-gradient(90deg, rgb(var(--color-primary-rgb) / 0.88), rgb(var(--color-primary-rgb) / 0.48)), url("../images/support/support-step-06-cnc-machine.jpg");
