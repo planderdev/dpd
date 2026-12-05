@@ -583,31 +583,24 @@ html.lenis.lenis-smooth iframe {
   text-align: center;
   text-decoration: none;
 }
-.dpd-main-business-card-link::before,
-.dpd-main-business-card-link::after {
+.dpd-main-business-card-item:nth-child(even) .dpd-main-business-card-link {
+  background: var(--component-main-business-card-bg-alternate);
+}
+.dpd-main-business-card-icon {
   position: absolute;
-  inset: 0;
-  z-index: -1;
-  content: "";
+  top: var(--component-main-business-card-icon-inset);
+  right: var(--component-main-business-card-icon-inset);
+  z-index: 0;
+  display: grid;
+  width: var(--component-main-business-card-icon-size);
+  height: var(--component-main-business-card-icon-size);
+  place-items: center;
+  color: var(--color-white);
+  font-size: var(--component-main-business-card-icon-size);
+  line-height: var(--leading-100);
+  opacity: var(--component-main-business-card-icon-opacity);
   pointer-events: none;
-  transition: opacity var(--motion-default) var(--easing-precision);
-}
-.dpd-main-business-card-link::before {
-  background: var(--component-main-business-card-overlay, none);
-}
-.dpd-main-business-card-link::after {
-  background: var(--component-main-business-card-hover-overlay, rgb(var(--color-secondary-rgb) / 0.24));
-  opacity: 0;
-}
-.dpd-main-business-card-link img {
-  position: absolute;
-  inset: 0;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transform: scale(1);
-  transition: transform var(--motion-slow) var(--easing-precision), filter var(--motion-default) var(--easing-precision);
+  user-select: none;
 }
 .dpd-main-business-default,
 .dpd-main-business-hover {
@@ -702,18 +695,6 @@ html.lenis.lenis-smooth iframe {
   font-weight: var(--font-weight-bold);
   letter-spacing: var(--tracking-none);
   line-height: var(--leading-100);
-}
-.dpd-main-business-card-link:hover::after,
-.dpd-main-business-card-link:focus-visible::after,
-.dpd-main-business-card-item.is-active .dpd-main-business-card-link::after,
-.dpd-main-business-card-item:focus-within .dpd-main-business-card-link::after {
-  opacity: 1;
-}
-.dpd-main-business-card-link:hover img,
-.dpd-main-business-card-link:focus-visible img,
-.dpd-main-business-card-item.is-active .dpd-main-business-card-link img,
-.dpd-main-business-card-item:focus-within .dpd-main-business-card-link img {
-  transform: scale(var(--component-main-business-card-media-hover-scale, 1.06));
 }
 .dpd-main-business-card-item:hover .dpd-main-business-default,
 .dpd-main-business-card-item.is-active .dpd-main-business-default,
@@ -1544,6 +1525,11 @@ html.lenis.lenis-smooth iframe {
     align-items: flex-end;
     justify-content: flex-start;
     text-align: left;
+  }
+  .dpd-main-business-card-icon {
+    width: var(--component-main-business-card-icon-size-mobile);
+    height: var(--component-main-business-card-icon-size-mobile);
+    font-size: var(--component-main-business-card-icon-size-mobile);
   }
   .dpd-main-business-default {
     opacity: 0;
