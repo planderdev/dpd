@@ -82,7 +82,7 @@
 					</div>
 				</div>
 				<div class="header-util-box">
-					<a href="../contact/contact.html" class="header-contact-btn">Inquiry</a>
+					<a href="../contact/contact.html" class="header-contact-btn">견적 및 상담</a>
 					<!-- 사이트맵 style 02,03,04,05 -->
 					<button class="sitemap-line-btn cm-sitemap-open-btn" title="Open the sitemap">
 						<span class="line line1"></span><span class="line line2"></span>
@@ -187,11 +187,33 @@
 				</aside>
 				<section class="pr-page dpd-board-page">
 					<div class="data-content" data-scroll="fade-up">
-						<article class="bbs-list-con"><aside class="board-list-summary"><p class="total-list-con">총 : <b class="cm-bbs-font-color">3</b>건</p></aside><ul class="board-entry-list dpd-resource-card-list">
+						<article class="bbs-list-con" data-dpd-resource-board><aside class="board-list-summary"><p class="total-list-con" tabindex="-1" role="status" aria-live="polite">총 : <b class="cm-bbs-font-color">3</b>건</p></aside><ul id="resourceList" class="board-entry-list dpd-resource-card-list">
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[도면자료] HANDRIVE 도면 자료</p><p class="bbs-subject-txt">HANDRIVE DD MOTOR 적용 검토를 위한 도면 자료입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/plan/handrive-2dcad.zip" download="2DCAD.zip" aria-label="HANDRIVE 도면 자료 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[도면자료] DONGWOO ROBOT 자료</p><p class="bbs-subject-txt">DONGWOO ROBOT 단축 로봇 검토를 위한 로컬 자료입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/catalog/dongwoo-robot-catalog.pdf" download="동우로봇_종합카달로그-V1.pdf" aria-label="DONGWOO ROBOT 자료 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[도면자료] ACTONE HOLLOW ROTARY REDUCER 자료</p><p class="bbs-subject-txt">ACTONE HOLLOW ROTARY REDUCER 적용 검토를 위한 로컬 자료입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/catalog/actone-hollow-rotary-reducer.pdf" download="엑트원-중공감속기.pdf" aria-label="ACTONE HOLLOW ROTARY REDUCER 자료 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
-						</ul></article>
+						</ul>
+						<div class="dpd-board-empty" hidden>
+							<strong>검색 결과가 없습니다.</strong>
+							<p>다른 검색어를 입력하거나 전체 자료를 확인해 주세요.</p>
+							<button type="button">전체 자료 보기</button>
+						</div>
+						<div class="dpd-board-footer">
+							<nav class="dpd-board-pagination" aria-label="자료실 페이지 이동"></nav>
+							<form class="dpd-board-search" role="search" aria-label="자료 검색">
+								<label for="resourceSearch">자료 검색</label>
+								<div class="dpd-board-search-fields">
+									<label class="blind" for="resourceSearchScope">검색 범위</label>
+									<select id="resourceSearchScope" name="scope">
+										<option value="all">전체</option>
+										<option value="title">제목</option>
+										<option value="summary">내용</option>
+									</select>
+									<input id="resourceSearch" type="search" name="q" placeholder="검색어를 입력해 주세요" aria-controls="resourceList">
+									<button type="submit"><i class="ri-search-line" aria-hidden="true"></i><span>검색</span></button>
+								</div>
+							</form>
+						</div>
+						</article>
 					</div>
 				</section>
 			</section>

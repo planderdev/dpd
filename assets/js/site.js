@@ -682,6 +682,138 @@
     });
   };
 
+  const initResourceBoards = () => {
+    qa("[data-dpd-resource-board]").forEach((board) => {
+      const list = q(".board-entry-list", board);
+      const form = q(".dpd-board-search", board);
+      const pagination = q(".dpd-board-pagination", board);
+      const empty = q(".dpd-board-empty", board);
+      const summary = q(".total-list-con", board);
+      if (!list || !form || !pagination || !empty || !summary) return;
+
+      const input = form.elements.q;
+      const scope = form.elements.scope;
+      const pageSize = 10;
+      const isEnglish = window.DPD_I18N?.isEnglish;
+      const labels = isEnglish
+        ? { first: "First page", previous: "Previous page", next: "Next page", last: "Last page", page: "Page" }
+        : { first: "첫 페이지", previous: "이전 페이지", next: "다음 페이지", last: "마지막 페이지", page: "페이지" };
+      let items = qa(".bbs-item", list);
+      let page = 1;
+      let query = "";
+      let field = "all";
+      const normalize = (value) => (value || "").normalize("NFKC").toLocaleLowerCase().replace(/\s+/g, " ").trim();
+
+      const readLocation = () => {
+        const params = new URLSearchParams(location.search);
+        query = (params.get("q") || "").trim();
+        field = ["title", "summary"].includes(params.get("scope")) ? params.get("scope") : "all";
+        page = Math.max(1, Math.floor(Number(params.get("page")) || 1));
+        input.value = query;
+        scope.value = field;
+      };
+      const pageUrl = (number) => {
+        const url = new URL(location.href);
+        if (query) url.searchParams.set("q", query);
+        else url.searchParams.delete("q");
+        if (field !== "all") url.searchParams.set("scope", field);
+        else url.searchParams.delete("scope");
+        if (number > 1) url.searchParams.set("page", number);
+        else url.searchParams.delete("page");
+        url.hash = "content";
+        return `${url.pathname}${url.search}${url.hash}`;
+      };
+      const makeLink = (number, label, icon, disabled = false) => {
+        const link = doc.createElement(disabled ? "span" : "a");
+        link.setAttribute("aria-label", label);
+        if (disabled) link.setAttribute("aria-disabled", "true");
+        else {
+          link.href = pageUrl(number);
+          link.dataset.page = String(number);
+          if (!icon && number === page) link.setAttribute("aria-current", "page");
+        }
+        if (icon) {
+          const symbol = doc.createElement("i");
+          symbol.className = icon;
+          symbol.setAttribute("aria-hidden", "true");
+          link.append(symbol);
+        } else link.textContent = String(number);
+        return link;
+      };
+      const render = () => {
+        const words = normalize(query).split(" ").filter(Boolean);
+        const filtered = items.filter((item) => {
+          const text = qa(".bbs-subject-txt", item);
+          const searchable = field === "title" ? text[0]?.textContent
+            : field === "summary" ? text[1]?.textContent
+            : text.map((node) => node.textContent).join(" ") + " " + (q("[download]", item)?.getAttribute("download") || "");
+          return words.every((word) => normalize(searchable).includes(word));
+        });
+        const pageCount = Math.max(1, Math.ceil(filtered.length / pageSize));
+        page = clamp(page, 1, pageCount);
+        const visible = new Set(filtered.slice((page - 1) * pageSize, page * pageSize));
+        items.forEach((item) => { item.hidden = !visible.has(item); });
+        q("b", summary).textContent = String(filtered.length);
+        empty.hidden = filtered.length > 0;
+        pagination.replaceChildren();
+        pagination.append(
+          makeLink(1, labels.first, "ri-arrow-left-double-line", page === 1),
+          makeLink(page - 1, labels.previous, "ri-arrow-left-s-line", page === 1)
+        );
+        const start = Math.max(1, Math.min(page - 2, pageCount - 4));
+        const end = Math.min(pageCount, start + 4);
+        for (let number = start; number <= end; number += 1) {
+          pagination.append(makeLink(number, `${labels.page} ${number}`));
+        }
+        pagination.append(
+          makeLink(page + 1, labels.next, "ri-arrow-right-s-line", page === pageCount),
+          makeLink(pageCount, labels.last, "ri-arrow-right-double-line", page === pageCount)
+        );
+      };
+      const update = () => {
+        render();
+        const url = pageUrl(page);
+        if (url !== `${location.pathname}${location.search}${location.hash}`) history.pushState(null, "", url);
+        summary.focus({ preventScroll: true });
+        window.moveScrollTop(Math.max(0, board.getBoundingClientRect().top + window.scrollY - parseToken("--header-height", 96) - parseToken("--space-24", 24)));
+      };
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        query = input.value.trim();
+        field = scope.value;
+        page = 1;
+        update();
+      });
+      input.addEventListener("search", () => {
+        if (!input.value) form.requestSubmit();
+      });
+      pagination.addEventListener("click", (event) => {
+        const link = event.target.closest("a[data-page]");
+        if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        page = Number(link.dataset.page);
+        update();
+      });
+      q("button", empty).addEventListener("click", () => {
+        input.value = "";
+        scope.value = "all";
+        form.requestSubmit();
+      });
+      window.addEventListener("popstate", () => {
+        readLocation();
+        render();
+      });
+      window.addEventListener("dpd:cms-rendered", () => {
+        initResourceFileBadges();
+        items = qa(".bbs-item", list);
+        render();
+      });
+      readLocation();
+      render();
+    });
+  };
+
   const initTabs = () => {
     const setupTabContainer = (container) => {
       const tabItems = qa(".tabs li, .tab-list li, .location-tab li, .cm-tab-list li", container);
@@ -1670,6 +1802,7 @@
     initModalLinks();
     initFormControls();
     initResourceFileBadges();
+    initResourceBoards();
     initTabs();
     initDropMenus();
     initFixedTabs();

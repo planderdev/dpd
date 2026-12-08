@@ -84,7 +84,7 @@
 					</div>
 				</div>
 				<div class="header-util-box">
-					<a href="../contact/contact.html" class="header-contact-btn">Inquiry</a>
+					<a href="../contact/contact.html" class="header-contact-btn">견적 및 상담</a>
 					<!-- 사이트맵 style 02,03,04,05 -->
 					<button class="sitemap-line-btn cm-sitemap-open-btn" title="Open the sitemap">
 						<span class="line line1"></span><span class="line line2"></span>
@@ -189,14 +189,36 @@
 				</aside>
 				<section class="pr-page dpd-board-page">
 					<div class="data-content" data-scroll="fade-up">
-						<article class="bbs-list-con"><aside class="board-list-summary"><p class="total-list-con">총 : <b class="cm-bbs-font-color">6</b>건</p></aside><ul class="board-entry-list dpd-resource-card-list">
+						<article class="bbs-list-con" data-dpd-resource-board><aside class="board-list-summary"><p class="total-list-con" tabindex="-1" role="status" aria-live="polite">총 : <b class="cm-bbs-font-color">6</b>건</p></aside><ul id="resourceList" class="board-entry-list dpd-resource-card-list">
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[카탈로그] E MOTION TEK 카탈로그</p><p class="bbs-subject-txt">모션 컨트롤러, 스텝 모터 및 드라이버, IO 모듈 자료입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/catalog/e-motion-tek-catalog.pdf" download="20250401_더모션카다로그통합웹-1-1.pdf" aria-label="E MOTION TEK 카탈로그 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[카탈로그] DONGWOO ROBOT 카탈로그</p><p class="bbs-subject-txt">BALL SCREW, BELT, LINEAR 타입 단축 로봇 자료입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/catalog/dongwoo-robot-catalog.pdf" download="동우로봇_종합카달로그-V1.pdf" aria-label="DONGWOO ROBOT 카탈로그 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[카탈로그] YAMAHA SCARA ROBOT 카탈로그</p><p class="bbs-subject-txt">YAMAHA SCARA ROBOT 검토용 카탈로그입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/catalog/yamaha-scara-yk-xseries.pdf" download="YK-Xseries_202408-DK.pdf" aria-label="YAMAHA SCARA ROBOT 카탈로그 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[카탈로그] J-ONE CAM RACK &amp; ROLLER PINION 카탈로그</p><p class="bbs-subject-txt">CAM RACK, ROLLER PINION, INDEX UNIT, BEARING UNIT 자료입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/catalog/j-one-corporation-catalog.pdf" download="주제이원코퍼레이션-카탈로그.pdf" aria-label="J-ONE CAM RACK &amp; ROLLER PINION 카탈로그 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[카탈로그] ACTONE HOLLOW ROTARY REDUCER 카탈로그</p><p class="bbs-subject-txt">ACTONE 중공 회전 감속기 제품 자료입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/catalog/actone-hollow-rotary-reducer.pdf" download="엑트원-중공감속기.pdf" aria-label="ACTONE HOLLOW ROTARY REDUCER 카탈로그 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
 							<li class="bbs-item"><div class="bbs-list-info-con"><p class="bbs-subject-txt">[카탈로그] SANGO CAM INDEX DRIVE 카탈로그</p><p class="bbs-subject-txt">CAM INDEX DRIVE 및 HYPOID HOLLOW REDUCER 검토 자료입니다.</p></div><div class="bbs-right-info-con"><div class="data-btn-box"><a class="data-action-btn" href="../../assets/downloads/catalog/sango-cam-indexing-table.pdf" download="SANGO_Cam-Indexing-Table-2.pdf" aria-label="SANGO CAM INDEX DRIVE 카탈로그 다운로드"><span>다운로드</span><i class="ri-download-line" aria-hidden="true"></i></a></div></div></li>
-						</ul></article>
+						</ul>
+						<div class="dpd-board-empty" hidden>
+							<strong>검색 결과가 없습니다.</strong>
+							<p>다른 검색어를 입력하거나 전체 자료를 확인해 주세요.</p>
+							<button type="button">전체 자료 보기</button>
+						</div>
+						<div class="dpd-board-footer">
+							<nav class="dpd-board-pagination" aria-label="자료실 페이지 이동"></nav>
+							<form class="dpd-board-search" role="search" aria-label="자료 검색">
+								<label for="resourceSearch">자료 검색</label>
+								<div class="dpd-board-search-fields">
+									<label class="blind" for="resourceSearchScope">검색 범위</label>
+									<select id="resourceSearchScope" name="scope">
+										<option value="all">전체</option>
+										<option value="title">제목</option>
+										<option value="summary">내용</option>
+									</select>
+									<input id="resourceSearch" type="search" name="q" placeholder="검색어를 입력해 주세요" aria-controls="resourceList">
+									<button type="submit"><i class="ri-search-line" aria-hidden="true"></i><span>검색</span></button>
+								</div>
+							</form>
+						</div>
+						</article>
 					</div>
 				</section>
 			</section>
