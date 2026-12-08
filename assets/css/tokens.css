@@ -148,6 +148,8 @@
   --component-main-business-card-image-01: url("../images/dpd/main-business-01.jpg");
   --component-main-business-card-image-02: url("../images/dpd/main-business-02.jpg");
   --component-main-business-card-image-03: url("../images/dpd/main-business-03.jpg");
+  /* 품목 태그가 그래픽 아랫부분의 선·점과 겹칠 때 태그 뒤에 까는 옅은 막. */
+  --component-main-business-card-scrim: linear-gradient(180deg, rgb(var(--color-primary-rgb) / 0) 40%, rgb(var(--color-primary-rgb) / 0.56) 100%);
   /* 그래픽이 뜨기 전, 그리고 그래픽 뒤에 깔리는 바탕색. */
   --component-philosophy-visual-bg: var(--color-primary);
   --component-support-process-thumb-bg: var(--color-primary);
