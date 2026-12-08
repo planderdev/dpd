@@ -576,7 +576,11 @@ html.lenis.lenis-smooth iframe {
   justify-content: center;
   overflow: hidden;
   border-radius: var(--radius-24);
-  background: var(--component-main-business-card-bg);
+  background-color: var(--component-main-business-card-bg);
+  background-image: var(--component-main-business-card-image-01);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   color: var(--color-white);
   isolation: isolate;
   outline-offset: var(--space-8);
@@ -584,23 +588,13 @@ html.lenis.lenis-smooth iframe {
   text-decoration: none;
 }
 .dpd-main-business-card-item:nth-child(even) .dpd-main-business-card-link {
-  background: var(--component-main-business-card-bg-alternate);
+  background-color: var(--component-main-business-card-bg-alternate);
 }
-.dpd-main-business-card-icon {
-  position: absolute;
-  top: var(--component-main-business-card-icon-inset);
-  right: var(--component-main-business-card-icon-inset);
-  z-index: 0;
-  display: grid;
-  width: var(--component-main-business-card-icon-size);
-  height: var(--component-main-business-card-icon-size);
-  place-items: center;
-  color: var(--color-white);
-  font-size: var(--component-main-business-card-icon-size);
-  line-height: var(--leading-100);
-  opacity: var(--component-main-business-card-icon-opacity);
-  pointer-events: none;
-  user-select: none;
+.dpd-main-business-card-item:nth-child(2) .dpd-main-business-card-link {
+  background-image: var(--component-main-business-card-image-02);
+}
+.dpd-main-business-card-item:nth-child(3) .dpd-main-business-card-link {
+  background-image: var(--component-main-business-card-image-03);
 }
 .dpd-main-business-default,
 .dpd-main-business-hover {
@@ -1525,11 +1519,6 @@ html.lenis.lenis-smooth iframe {
     align-items: flex-end;
     justify-content: flex-start;
     text-align: left;
-  }
-  .dpd-main-business-card-icon {
-    width: var(--component-main-business-card-icon-size-mobile);
-    height: var(--component-main-business-card-icon-size-mobile);
-    font-size: var(--component-main-business-card-icon-size-mobile);
   }
   .dpd-main-business-default {
     opacity: 0;

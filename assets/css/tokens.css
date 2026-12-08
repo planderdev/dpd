@@ -144,10 +144,10 @@
   --component-main-visual-nav-color: var(--color-white);
   --component-main-business-card-bg: var(--color-secondary);
   --component-main-business-card-bg-alternate: var(--color-primary);
-  --component-main-business-card-icon-size: var(--space-160);
-  --component-main-business-card-icon-size-mobile: var(--space-128);
-  --component-main-business-card-icon-inset: var(--space-24);
-  --component-main-business-card-icon-opacity: 0.2;
+  /* 카드별 그래픽. 위의 두 색은 그래픽이 뜨기 전 바탕으로 남는다. */
+  --component-main-business-card-image-01: url("../images/dpd/main-business-01.jpg");
+  --component-main-business-card-image-02: url("../images/dpd/main-business-02.jpg");
+  --component-main-business-card-image-03: url("../images/dpd/main-business-03.jpg");
   /* 그래픽이 뜨기 전, 그리고 그래픽 뒤에 깔리는 바탕색. */
   --component-philosophy-visual-bg: var(--color-primary);
   --component-support-process-thumb-bg: var(--color-primary);
