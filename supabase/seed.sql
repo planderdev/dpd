@@ -7,8 +7,8 @@
 -- mainHero (2건)
 delete from public.main_hero where id = 'hero-field-engineering';
 insert into public.main_hero ("id", "enabled", "eyebrow", "title", "media_type", "media", "alt", "sort_order") values
-  ('hero-total-solution', true, 'TOTAL SOLUTION', '공장 자동화의 모든 해답, 디피디에 있습니다', 'video', 'assets/images/dpd/main-hero-01.mp4', '공장 자동화 토탈 솔루션', 0),
-  ('hero-global-partnership', true, 'GLOBAL PARTNERSHIP', '글로벌 부품, 국내 기술력으로 연결하다', 'video', 'assets/images/dpd/main-hero-02.mp4', '글로벌 자동화 부품 파트너십', 1)
+  ('hero-total-solution', true, 'TOTAL SOLUTION', '공장 자동화의 모든 해답, 디피디에 있습니다', 'video', 'assets/images/dpd/main-hero-01.mp4?v=20261208', '공장 자동화 토탈 솔루션', 0),
+  ('hero-global-partnership', true, 'GLOBAL PARTNERSHIP', '글로벌 부품, 국내 기술력으로 연결하다', 'video', 'assets/images/dpd/main-hero-02.mp4?v=20261208', '글로벌 자동화 부품 파트너십', 1)
 on conflict (id) do update set
   "enabled" = excluded."enabled",
   "eyebrow" = excluded."eyebrow",
@@ -201,12 +201,12 @@ on conflict (id) do update set
 
 -- supportSteps (6건)
 insert into public.support_steps ("id", "enabled", "step", "title", "description", "image", "alt", "sort_order") values
-  ('support-step-01', true, 'STEP 01', '기술·견적 문의 접수', '온라인, 전화, 이메일을 통해 사용 조건과 요구 사양을 접수합니다.', 'assets/images/support/support-step-01-control-panel.jpg', '기술 문의를 검토하는 자동화 제어 패널 이미지', 0),
-  ('support-step-02', true, 'STEP 02', '제품 선정 상담', '용도, 하중, 정밀도, 납기 조건을 검토해 최적 품목을 제안합니다.', 'assets/images/support/support-step-02-clean-room.jpg', '제품 선정 상담을 위한 클린룸 제조 현장 이미지', 1),
-  ('support-step-03', true, 'STEP 03', '도면·기술자료 제공', '도면, 카탈로그, 기술자료를 제공하고 적용 사양을 함께 검토합니다.', 'assets/images/support/support-step-03-machine-panel.jpg', '도면과 기술자료 검토용 산업 장비 제어 패널 이미지', 2),
-  ('support-step-04', true, 'STEP 04', '공급·납품', '경쟁력 있는 가격과 안정적인 납기로 제품을 공급합니다.', 'assets/images/support/support-step-04-conveyor.jpg', '공급과 납품을 위한 산업용 컨베이어 현장 이미지', 3),
-  ('support-step-05', true, 'STEP 05', '설치·운영 지원', '현장 설치와 초기 운전 과정에서 필요한 기술 지원을 제공합니다.', 'assets/images/support/support-step-05-robot-arm.jpg', '설치 운영 지원을 위한 로봇 자동화 설비 이미지', 4),
-  ('support-step-06', true, 'STEP 06', '유지보수·사후 대응', '납품 이후에도 운전 안정성과 유지보수를 위한 대응을 이어갑니다.', 'assets/images/support/support-step-06-cnc-machine.jpg', '유지보수 사후 대응을 위한 CNC 가공 설비 이미지', 5)
+  ('support-step-01', true, 'STEP 01', '기술·견적 문의 접수', '온라인, 전화, 이메일을 통해 사용 조건과 요구 사양을 접수합니다.', 'assets/images/support/support-step-01-control-panel.jpg?v=20261208', '기술·견적 문의 접수를 나타낸 말풍선 아이콘', 0),
+  ('support-step-02', true, 'STEP 02', '제품 선정 상담', '용도, 하중, 정밀도, 납기 조건을 검토해 최적 품목을 제안합니다.', 'assets/images/support/support-step-02-clean-room.jpg?v=20261208', '제품 선정 상담을 나타낸 선택 목록 아이콘', 1),
+  ('support-step-03', true, 'STEP 03', '도면·기술자료 제공', '도면, 카탈로그, 기술자료를 제공하고 적용 사양을 함께 검토합니다.', 'assets/images/support/support-step-03-machine-panel.jpg?v=20261208', '도면·기술자료 제공을 나타낸 도면 문서 아이콘', 2),
+  ('support-step-04', true, 'STEP 04', '공급·납품', '경쟁력 있는 가격과 안정적인 납기로 제품을 공급합니다.', 'assets/images/support/support-step-04-conveyor.jpg?v=20261208', '공급·납품을 나타낸 배송 트럭 아이콘', 3),
+  ('support-step-05', true, 'STEP 05', '설치·운영 지원', '현장 설치와 초기 운전 과정에서 필요한 기술 지원을 제공합니다.', 'assets/images/support/support-step-05-robot-arm.jpg?v=20261208', '설치·운영 지원을 나타낸 기어와 가동 아이콘', 4),
+  ('support-step-06', true, 'STEP 06', '유지보수·사후 대응', '납품 이후에도 운전 안정성과 유지보수를 위한 대응을 이어갑니다.', 'assets/images/support/support-step-06-cnc-machine.jpg?v=20261208', '유지보수·사후 대응을 나타낸 순환 점검 아이콘', 5)
 on conflict (id) do update set
   "enabled" = excluded."enabled",
   "step" = excluded."step",

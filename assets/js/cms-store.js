@@ -25,7 +25,7 @@
           eyebrow: "TOTAL SOLUTION",
           title: "공장 자동화의 모든 해답, 디피디에 있습니다",
           mediaType: "video",
-          media: "assets/images/dpd/main-hero-01.mp4",
+          media: "assets/images/dpd/main-hero-01.mp4?v=20261208",
           alt: "공장 자동화 토탈 솔루션"
         },
         {
@@ -34,7 +34,7 @@
           eyebrow: "GLOBAL PARTNERSHIP",
           title: "글로벌 부품, 국내 기술력으로 연결하다",
           mediaType: "video",
-          media: "assets/images/dpd/main-hero-02.mp4",
+          media: "assets/images/dpd/main-hero-02.mp4?v=20261208",
           alt: "글로벌 자동화 부품 파트너십"
         }
       ],
@@ -726,8 +726,8 @@
           "step": "STEP 01",
           "title": "기술·견적 문의 접수",
           "description": "온라인, 전화, 이메일을 통해 사용 조건과 요구 사양을 접수합니다.",
-          "image": "assets/images/support/support-step-01-control-panel.jpg",
-          "alt": "기술 문의를 검토하는 자동화 제어 패널 이미지"
+          "image": "assets/images/support/support-step-01-control-panel.jpg?v=20261208",
+          "alt": "기술·견적 문의 접수를 나타낸 말풍선 아이콘"
         },
         {
           "id": "support-step-02",
@@ -735,8 +735,8 @@
           "step": "STEP 02",
           "title": "제품 선정 상담",
           "description": "용도, 하중, 정밀도, 납기 조건을 검토해 최적 품목을 제안합니다.",
-          "image": "assets/images/support/support-step-02-clean-room.jpg",
-          "alt": "제품 선정 상담을 위한 클린룸 제조 현장 이미지"
+          "image": "assets/images/support/support-step-02-clean-room.jpg?v=20261208",
+          "alt": "제품 선정 상담을 나타낸 선택 목록 아이콘"
         },
         {
           "id": "support-step-03",
@@ -744,8 +744,8 @@
           "step": "STEP 03",
           "title": "도면·기술자료 제공",
           "description": "도면, 카탈로그, 기술자료를 제공하고 적용 사양을 함께 검토합니다.",
-          "image": "assets/images/support/support-step-03-machine-panel.jpg",
-          "alt": "도면과 기술자료 검토용 산업 장비 제어 패널 이미지"
+          "image": "assets/images/support/support-step-03-machine-panel.jpg?v=20261208",
+          "alt": "도면·기술자료 제공을 나타낸 도면 문서 아이콘"
         },
         {
           "id": "support-step-04",
@@ -753,8 +753,8 @@
           "step": "STEP 04",
           "title": "공급·납품",
           "description": "경쟁력 있는 가격과 안정적인 납기로 제품을 공급합니다.",
-          "image": "assets/images/support/support-step-04-conveyor.jpg",
-          "alt": "공급과 납품을 위한 산업용 컨베이어 현장 이미지"
+          "image": "assets/images/support/support-step-04-conveyor.jpg?v=20261208",
+          "alt": "공급·납품을 나타낸 배송 트럭 아이콘"
         },
         {
           "id": "support-step-05",
@@ -762,8 +762,8 @@
           "step": "STEP 05",
           "title": "설치·운영 지원",
           "description": "현장 설치와 초기 운전 과정에서 필요한 기술 지원을 제공합니다.",
-          "image": "assets/images/support/support-step-05-robot-arm.jpg",
-          "alt": "설치 운영 지원을 위한 로봇 자동화 설비 이미지"
+          "image": "assets/images/support/support-step-05-robot-arm.jpg?v=20261208",
+          "alt": "설치·운영 지원을 나타낸 기어와 가동 아이콘"
         },
         {
           "id": "support-step-06",
@@ -771,8 +771,8 @@
           "step": "STEP 06",
           "title": "유지보수·사후 대응",
           "description": "납품 이후에도 운전 안정성과 유지보수를 위한 대응을 이어갑니다.",
-          "image": "assets/images/support/support-step-06-cnc-machine.jpg",
-          "alt": "유지보수 사후 대응을 위한 CNC 가공 설비 이미지"
+          "image": "assets/images/support/support-step-06-cnc-machine.jpg?v=20261208",
+          "alt": "유지보수·사후 대응을 나타낸 순환 점검 아이콘"
         }
       ],
       networkPartner: [

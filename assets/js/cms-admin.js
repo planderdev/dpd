@@ -355,7 +355,7 @@
       groups: [
         {
           title: "프로세스 단계",
-          desc: "기술지원 솔루션 페이지의 단계 카드에 반영됩니다. 현재 카드 윗부분은 사진 대신 단색으로 나가며, 아래 이미지 입력은 화면에 보이지 않습니다.",
+          desc: "기술지원 솔루션 페이지의 단계 카드에 반영됩니다.",
           fields: [
             { name: "enabled", label: "노출", type: "checkbox" },
             { name: "step", label: "단계 라벨", type: "text" },
@@ -466,7 +466,7 @@
       eyebrow: "NEW HERO",
       title: "새 메인 히어로 문구",
       mediaType: "video",
-      media: "assets/images/dpd/main-hero-01.mp4",
+      media: "assets/images/dpd/main-hero-01.mp4?v=20261208",
       alt: "새 메인 히어로"
     },
     developmentItems: {
@@ -532,7 +532,7 @@
     companyProfile: { enabled: true, label: "새 항목", value: "내용을 입력하세요.", note: "" },
     companyHistory: { enabled: true, year: String(new Date().getFullYear()), month: "01", text: "연혁 내용을 입력하세요." },
     certificates: { enabled: true, title: "새 인증서", image: "assets/images/dpd/certificates/venture-certificate.jpg", alt: "새 인증서" },
-    supportSteps: { enabled: true, step: "STEP 07", title: "새 단계", description: "단계 설명을 입력하세요.", image: "assets/images/support/support-step-01-control-panel.jpg", alt: "새 단계 이미지" },
+    supportSteps: { enabled: true, step: "STEP 07", title: "새 단계", description: "단계 설명을 입력하세요.", image: "assets/images/support/support-step-01-control-panel.jpg?v=20261208", alt: "새 단계 이미지" },
     networkPartner: { enabled: true, label: "새 항목", value: "내용을 입력하세요." },
     networkCoverage: { enabled: true, region: "새 지역", description: "대응 내용을 입력하세요." },
     networkResponse: { enabled: true, title: "새 대응 항목", description: "대응 내용을 입력하세요." }
