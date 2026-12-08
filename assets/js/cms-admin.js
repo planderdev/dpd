@@ -355,7 +355,7 @@
       groups: [
         {
           title: "프로세스 단계",
-          desc: "기술지원 솔루션 페이지의 단계 카드에 반영됩니다.",
+          desc: "기술지원 솔루션 페이지의 단계 카드에 반영됩니다. 현재 카드 윗부분은 사진 대신 단색으로 나가며, 아래 이미지 입력은 화면에 보이지 않습니다.",
           fields: [
             { name: "enabled", label: "노출", type: "checkbox" },
             { name: "step", label: "단계 라벨", type: "text" },

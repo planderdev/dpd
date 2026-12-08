@@ -607,7 +607,7 @@
     grid.innerHTML = steps.map(function (item) {
       return [
         '<article>',
-        '  <figure class="dpd-support-process-thumb"><img src="' + esc(assetPath(item.image)) + '" alt="' + esc(item.alt || item.title) + '" loading="lazy"></figure>',
+        '  <figure class="dpd-support-process-thumb" aria-hidden="true"></figure>',
         '  <div class="dpd-support-process-body"><span>' + esc(item.step) + '</span><h5>' + esc(item.title) + '</h5><p>' + esc(item.description) + '</p></div>',
         '</article>'
       ].join("");

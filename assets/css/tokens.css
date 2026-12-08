@@ -148,6 +148,11 @@
   --component-main-business-card-icon-size-mobile: var(--space-128);
   --component-main-business-card-icon-inset: var(--space-24);
   --component-main-business-card-icon-opacity: 0.2;
+  /* 사진 대신 단색을 쓰는 나머지 영역. BUSINESS 카드와 같은 두 색을 돌려쓴다. */
+  --component-philosophy-visual-bg: var(--color-primary);
+  --component-support-process-thumb-bg: var(--color-primary);
+  --component-support-process-thumb-bg-alternate: var(--color-secondary);
+  --component-network-card-visual-bg: var(--color-primary);
   --component-main-business-card-gap: var(--space-24);
   --component-main-business-card-height: var(--space-720);
   --component-main-business-card-rest-grow: 1;
