@@ -7,8 +7,8 @@
 -- mainHero (2건)
 delete from public.main_hero where id = 'hero-field-engineering';
 insert into public.main_hero ("id", "enabled", "eyebrow", "title", "media_type", "media", "alt", "sort_order") values
-  ('hero-total-solution', true, 'TOTAL SOLUTION', '공장 자동화의 모든 해답, 디피디에 있습니다', 'video', 'assets/images/dpd/main-hero-01.mp4?v=20261208', '공장 자동화 토탈 솔루션', 0),
-  ('hero-global-partnership', true, 'GLOBAL PARTNERSHIP', '글로벌 부품, 국내 기술력으로 연결하다', 'video', 'assets/images/dpd/main-hero-02.mp4?v=20261208', '글로벌 자동화 부품 파트너십', 1)
+  ('hero-total-solution', true, 'TOTAL SOLUTION', '공장 자동화의 모든 해답, 디피디에 있습니다', 'video', 'assets/images/dpd/main-hero-01.mp4?v=20261208b', '공장 자동화 토탈 솔루션', 0),
+  ('hero-global-partnership', true, 'GLOBAL PARTNERSHIP', '글로벌 부품, 국내 기술력으로 연결하다', 'video', 'assets/images/dpd/main-hero-02.mp4?v=20261208b', '글로벌 자동화 부품 파트너십', 1)
 on conflict (id) do update set
   "enabled" = excluded."enabled",
   "eyebrow" = excluded."eyebrow",
