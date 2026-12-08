@@ -148,11 +148,10 @@
   --component-main-business-card-icon-size-mobile: var(--space-128);
   --component-main-business-card-icon-inset: var(--space-24);
   --component-main-business-card-icon-opacity: 0.2;
-  /* 사진 대신 단색을 쓰는 나머지 영역. BUSINESS 카드와 같은 두 색을 돌려쓴다. */
+  /* 그래픽이 뜨기 전, 그리고 그래픽 뒤에 깔리는 바탕색. */
   --component-philosophy-visual-bg: var(--color-primary);
   --component-support-process-thumb-bg: var(--color-primary);
-  --component-support-process-thumb-bg-alternate: var(--color-secondary);
-  --component-network-card-visual-bg: var(--color-primary);
+  --component-network-card-visual-bg: linear-gradient(180deg, rgb(var(--color-primary-rgb) / 0.12), rgb(var(--color-primary-rgb) / 0.48)), url("../images/dpd/network-card-bg.jpg");
   --component-main-business-card-gap: var(--space-24);
   --component-main-business-card-height: var(--space-720);
   --component-main-business-card-rest-grow: 1;
@@ -175,7 +174,7 @@
   --component-main-business-card-tag-reveal-height: var(--space-192);
   --component-main-business-card-tag-border: 1px solid rgb(var(--color-white-rgb) / 0.56);
   --component-main-business-card-tag-surface: rgb(var(--color-primary-rgb) / 0.12);
-  --component-main-development-bg: linear-gradient(90deg, rgb(var(--color-primary-rgb) / 0.88), rgb(var(--color-primary-rgb) / 0.48)), url("../images/support/support-step-06-cnc-machine.jpg");
+  --component-main-development-bg: linear-gradient(90deg, rgb(var(--color-primary-rgb) / 0.88), rgb(var(--color-primary-rgb) / 0.48)), url("../images/dpd/main-development-bg.jpg");
   --component-main-development-copy-width: 50%;
   --component-main-development-copy-max-width: var(--space-560);
   --component-main-development-slide-width: var(--space-560);

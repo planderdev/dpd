@@ -429,15 +429,15 @@ window.DPD_CONTENT_DATA = {
       "자동화 솔루션 개발 자세히 보기": "Learn more about automation solution development",
       "자동화 부품 공급 자세히 보기": "Learn more about automation parts supply",
       "기술지원 및 사후대응 문의하기": "Contact us about technical support and after-service",
-      "로봇 암이 생산 라인에서 제품을 조립하는 이미지": "Robot arms assembling products on a production line",
+      "디피디 브랜드 그래픽": "DPD brand graphic",
       "박준일 대표이사 서명": "Signature of CEO Park Jun-il",
-      "도심 비즈니스 빌딩 이미지": "Business buildings in a city center",
-      "기술 문의를 검토하는 자동화 제어 패널 이미지": "Automation control panel used when reviewing technical enquiries",
-      "제품 선정 상담을 위한 클린룸 제조 현장 이미지": "Cleanroom manufacturing site for product selection consultation",
-      "도면과 기술자료 검토용 산업 장비 제어 패널 이미지": "Industrial equipment control panel for reviewing drawings and technical documents",
-      "공급과 납품을 위한 산업용 컨베이어 현장 이미지": "Industrial conveyor site for supply and delivery",
-      "설치 운영 지원을 위한 로봇 자동화 설비 이미지": "Robot automation equipment for installation and operation support",
-      "유지보수 사후 대응을 위한 CNC 가공 설비 이미지": "CNC machining equipment for maintenance and after-service"
+      "성장 단계를 나타낸 그래픽": "Graphic showing stages of growth",
+      "기술·견적 문의 접수를 나타낸 말풍선 아이콘": "Speech bubble icon representing technical and quotation enquiries",
+      "제품 선정 상담을 나타낸 선택 목록 아이콘": "Selection list icon representing product selection consultation",
+      "도면·기술자료 제공을 나타낸 도면 문서 아이콘": "Drawing document icon representing drawings and technical documents",
+      "공급·납품을 나타낸 배송 트럭 아이콘": "Delivery truck icon representing supply and delivery",
+      "설치·운영 지원을 나타낸 기어와 가동 아이콘": "Gear and play icon representing installation and operation support",
+      "유지보수·사후 대응을 나타낸 순환 점검 아이콘": "Cycle and check icon representing maintenance and after-service"
     },
     "titles": {
       "주식회사 디피디(DPD) | 공장 자동화 토탈 솔루션": "DPD Co., Ltd. | Factory Automation Total Solutions",

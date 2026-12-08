@@ -3641,9 +3641,6 @@ html.lenis.lenis-smooth iframe {
   overflow: hidden;
   background: var(--component-support-process-thumb-bg);
 }
-.dpd-support-process-grid article:nth-child(even) .dpd-support-process-thumb {
-  background: var(--component-support-process-thumb-bg-alternate);
-}
 .dpd-support-process-thumb img {
   width: 100%;
   height: 100%;
@@ -4135,8 +4132,7 @@ html.lenis.lenis-smooth iframe {
 .dpd-pin-hero .dpd-greeting-pin-visual::after {
   position: absolute;
   inset: 0;
-  /* 영상 위를 덮어 글자를 읽히게 하던 막. 단색 배경에는 필요 없다. */
-  background: none;
+  background: rgb(var(--color-primary-rgb) / 0.42);
   content: "";
 }
 .dpd-pin-hero .dpd-greeting-pin-visual img,
@@ -4199,7 +4195,11 @@ html.lenis.lenis-smooth iframe {
   width: 100%;
   min-height: var(--space-320);
   border-radius: var(--radius-8);
-  background: var(--component-network-card-visual-bg);
+  background-color: var(--color-primary);
+  background-image: var(--component-network-card-visual-bg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   content: "";
   grid-column: 1 / -1;
 }
@@ -5378,14 +5378,14 @@ html.lenis.lenis-smooth iframe {
   grid-row: 1;
   grid-column: 2;
   border-radius: var(--radius-32);
-  background: url("../images/dpd/automation-line.jpg") center / cover no-repeat;
+  background: url("../images/dpd/automation-line.jpg?v=20261208") center / cover no-repeat;
   content: "";
 }
 .dpd-company-vision .business-accordion-con .accordion-list .list-item:nth-child(2)::after {
-  background-image: url("../images/dpd/hero-robotics.jpg");
+  background-image: url("../images/dpd/hero-robotics.jpg?v=20261208");
 }
 .dpd-company-vision .business-accordion-con .accordion-list .list-item:nth-child(3)::after {
-  background-image: url("../images/dpd/hero-engineer.jpg");
+  background-image: url("../images/dpd/hero-engineer.jpg?v=20261208");
 }
 .dpd-company-vision .business-accordion-con .accordion-list .list-item:nth-child(even)::after {
   grid-column: 1;
@@ -5700,18 +5700,28 @@ html.lenis.lenis-smooth iframe {
   .dpd-company-vision .business-accordion-con .accordion-list .list-item,
 .dpd-company-vision .business-accordion-con .accordion-list .list-item.active {
     grid-template-columns: minmax(0, 1fr);
-    gap: var(--space-40);
+    gap: var(--space-16);
   }
+  /* 한 단으로 내려오면 번호·소제목, 본문, 그림을 각자 줄에 둔다. 넓은 화면처럼
+     소제목과 본문을 같은 칸에 겹쳐 두면, 소제목이 두 줄이 되거나 번호 아래로
+     내려가는 좁은 화면에서 본문 첫 줄과 겹친다. */
   .dpd-company-vision .business-accordion-con .accordion-list .list-item::after,
 .dpd-company-vision .business-accordion-con .accordion-list .list-item:nth-child(even)::after {
     grid-column: 1;
-    grid-row: 2;
+    grid-row: 3;
+    margin-top: var(--space-24);
   }
   .dpd-company-vision .business-accordion-con .accordion-list .list-item .tit-box,
 .dpd-company-vision .business-accordion-con .accordion-list .list-item .txt-box,
 .dpd-company-vision .business-accordion-con .accordion-list .list-item:nth-child(even) .tit-box,
 .dpd-company-vision .business-accordion-con .accordion-list .list-item:nth-child(even) .txt-box {
     grid-column: 1;
+  }
+  .dpd-company-vision .business-accordion-con .accordion-list .list-item .txt-box,
+.dpd-company-vision .business-accordion-con .accordion-list .list-item:nth-child(even) .txt-box {
+    grid-row: 2;
+    align-self: start;
+    padding-top: 0;
   }
   .dpd-location-card {
     grid-template-columns: minmax(0, 1fr);
