@@ -596,6 +596,22 @@ html.lenis.lenis-smooth iframe {
 .dpd-main-business-card-item:nth-child(3) .dpd-main-business-card-link {
   background-image: var(--component-main-business-card-image-03);
 }
+/* 태그가 보일 때만 켠다. 기본 상태의 카드는 그래픽 그대로 둔다. */
+.dpd-main-business-card-link::after {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: var(--component-main-business-card-scrim);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--motion-default) var(--easing-precision);
+}
+.dpd-main-business-card-item:hover .dpd-main-business-card-link::after,
+.dpd-main-business-card-item.is-active .dpd-main-business-card-link::after,
+.dpd-main-business-card-item:focus-within .dpd-main-business-card-link::after {
+  opacity: 1;
+}
 .dpd-main-business-default,
 .dpd-main-business-hover {
   position: absolute;
@@ -1519,6 +1535,9 @@ html.lenis.lenis-smooth iframe {
     align-items: flex-end;
     justify-content: flex-start;
     text-align: left;
+  }
+  .dpd-main-business-card-link::after {
+    opacity: 1;
   }
   .dpd-main-business-default {
     opacity: 0;
